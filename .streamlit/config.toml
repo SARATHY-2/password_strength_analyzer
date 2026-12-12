@@ -1,0 +1,21 @@
+# Streamlit configuration for Password Strength Analyzer
+
+[server]
+# Listen on the local machine only. Nothing is exposed to the network.
+address = "127.0.0.1"
+port = 8501
+
+[browser]
+# No analytics or tracking.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#C62828"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172033"
+font = "sans serif"
